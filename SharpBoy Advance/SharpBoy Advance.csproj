@@ -17,4 +17,8 @@
     <PackageReference Include="Silk.NET.OpenGL.Extensions.ImGui" Version="2.23.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="BIOS\" />
+  </ItemGroup>
+
 </Project>

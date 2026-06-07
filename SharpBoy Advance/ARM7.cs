@@ -8,7 +8,11 @@ namespace SharpBoy_Advance
 {
     public class CPU
     {
-        public static byte[] loadedMemory = new byte[0];
+
         public static bool showHexViewer = false;
+
+        
+
+
     }
 }
